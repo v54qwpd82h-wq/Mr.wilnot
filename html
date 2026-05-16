@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Wilnot House Cleaning LLC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="language-screen" class="lang-overlay">
+        <div class="lang-box">
+            <h2>Welcome / Byenvini / Bienvenue</h2>
+            <p>Please choose your language / Chwazi yon lang pou kòmanse / Choisissez une langue</p>
+            <div class="lang-buttons">
+                <button onclick="selectLanguage('en')">English</button>
+                <button onclick="selectLanguage('ht')">Kreyòl</button>
+                <button onclick="selectLanguage('fr')">Français</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-site" class="hidden">
+        
+        <header>
+            <div class="logo-area">
+                <h1>Mr. Wilnot</h1>
+                <p>HOUSE CLEANING LLC</p>
+            </div>
+            <div class="lang-selector-top">
+                <select id="top-lang-select" onchange="selectLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="ht">Kreyòl</option>
+                    <option value="fr">Français</option>
+                </select>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h2 id="hero-title">Clean Home. Peaceful Mind. Better Life!</h2>
+                <p id="hero-sub">We are in Florida and in all other states! Proudly serving Florida and all other states!</p>
+                <a href="#" id="whatsapp-btn-main" class="btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> <span id="btn-text-1">Book a Service</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="services">
+            <h2 id="title-services" class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-home service-icon"></i>
+                    <h3 id="srv-title-1">Residential Cleaning</h3>
+                    <p id="srv-desc-1">Cleaning homes, apartments, condos, Airbnb, and more.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-building service-icon"></i>
+                    <h3 id="srv-title-2">Commercial Cleaning</h3>
+                    <p id="srv-desc-2">Offices, stores, restaurants, clinics, schools, and more.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-broom service-icon"></i>
+                    <h3 id="srv-title-3">Deep Cleaning</h3>
+                    <p id="srv-desc-3">Detailed cleaning for places that need extra care.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-box-open service-icon"></i>
+                    <h3 id="srv-title-4">Move In / Move Out</h3>
+                    <p id="srv-desc-4">We prepare your home before you move in or after you move out.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us">
+            <h2 id="title-why" class="section-title">Why Choose Mr. Wilnot House Cleaning LLC?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-thumbs-up"></i>
+                    <h4 id="f-title-1">Quality Service</h4>
+                    <p id="f-desc-1">Professional work every time.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4 id="f-title-2">Reliable & Trustworthy</h4>
+                    <p id="f-desc-2">You can count on us without worry.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h4 id="f-title-3">Flexible & On-Time</h4>
+                    <p id="f-desc-3">We work around your schedule, and we always show up.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-leaf"></i>
+                    <h4 id="f-title-4">Safe Products</h4>
+                    <p id="f-desc-4">We use products that are safe for you and your family.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-users"></i>
+                    <h4 id="f-title-5">Satisfied Clients</h4>
+                    <p id="f-desc-5">Your satisfaction is our priority.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p id="footer-serve">Wherever you are, we are here for you!</p>
+                <h3>CONTACT US TODAY!</h3>
+                <p class="phone-num"><i class="fas fa-phone-alt"></i> 239-350-8368</p>
+                
+                <div class="badges">
+                    <span>Quality Cleaning</span>
+                    <span>Affordable Prices</span>
+                    <span>Professional Service</span>
+                    <span>Guaranteed Satisfaction</span>
+                </div>
+
+                <div class="social-media">
+                    <p id="follow-us">Follow us on social media!</p>
+                    <div class="icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
